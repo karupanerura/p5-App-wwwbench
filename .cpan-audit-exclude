@@ -1,0 +1,5 @@
+# CVE-2026-65059 (unbounded gzip/deflate decompression) was fixed in Furl 3.16,
+# and cpanfile requires Furl 3.16 or later. The advisory database lists no
+# fixed version yet, so it still flags every release. Remove this line once
+# the database lists Furl 3.16 as the fix.
+CPANSA-Furl-2026-65059
