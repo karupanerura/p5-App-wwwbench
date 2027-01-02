@@ -1,4 +1,5 @@
 requires 'Coro';
+requires 'Furl', '3.16';
 requires 'FurlX::Coro';
 requires 'List::Util';
 requires 'Time::HiRes';
